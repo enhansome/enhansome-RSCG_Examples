@@ -1,8 +1,367 @@
 {
   "items": [
     {
-      "description": "Those are the 303 Roslyn Source Code Generators that I have tested you can see and download source code example. ( including 16 from Microsoft )",
+      "description": "Those are the 312 Roslyn Source Code Generators that I have tested you can see and download source code example. ( including 16 from Microsoft )",
       "items": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "Source: https://github.com/incursa/generators",
+                  "description": "incursa/generators",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": null,
+                    "homepage": null,
+                    "id": 1021708099,
+                    "language": "C#",
+                    "license": "Apache-2.0",
+                    "last_commit": "2026-11-30T14:59:06Z",
+                    "open_issues": 0,
+                    "owner": "incursa",
+                    "repo": "generators",
+                    "stars": 0,
+                    "topics": []
+                  },
+                  "first_seen": "2026-11-30T17:24:05.929Z"
+                }
+              ],
+              "description": "Author: Incursa\nRoslyn source generators for strongly typed identifiers, enums, DTOs, and value objects from JSON or XML definitions.\nNuget: https://www.nuget.org/packages/Incursa.Generators/\nLink: https://ignatandrei.github.io/RSCG_Examples/v2/docs/Incursa.Generators",
+              "node_type": "group",
+              "title": "Expand"
+            }
+          ],
+          "description": "Generated on : 2026-11-30 => 30 November 2026",
+          "node_type": "group",
+          "title": "312. Incursa.Generators , in the EnhancementClass category"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "Source: https://github.com/ZeroAlloc-Net/ZeroAlloc.Validation",
+                  "description": "ZeroAlloc-Net/ZeroAlloc.Validation",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "A zero-allocation validation library for .NET. Roslyn source generator wires all rule evaluation at compile time — no reflection, no boxing, no runtime overhead.",
+                    "homepage": "https://validation.zeroalloc.net",
+                    "id": 1184545920,
+                    "language": "C#",
+                    "license": "MIT",
+                    "last_commit": "2026-11-28T17:01:22Z",
+                    "open_issues": 5,
+                    "owner": "ZeroAlloc-Net",
+                    "repo": "ZeroAlloc.Validation",
+                    "stars": 1,
+                    "topics": [
+                      "csharp",
+                      "dotnet",
+                      "native-aot",
+                      "roslyn",
+                      "source-generator",
+                      "validation",
+                      "zero-allocation",
+                      "zeroalloc"
+                    ]
+                  },
+                  "first_seen": "2026-11-30T17:24:05.929Z"
+                }
+              ],
+              "description": "Author: Marcel Roozekrans\nPackage Description\nNuget: https://www.nuget.org/packages/ZeroAlloc.Validation/\nLink: https://ignatandrei.github.io/RSCG_Examples/v2/docs/ZeroAlloc.Validation",
+              "node_type": "group",
+              "title": "Expand"
+            }
+          ],
+          "description": "Generated on : 2026-11-21 => 21 November 2026",
+          "node_type": "group",
+          "title": "311. ZeroAlloc.Validation , in the Validator category"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "Source: https://github.com/Tyrrx/Splice",
+                  "description": "Tyrrx/Splice",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "The Splice C# source generator allows you to easily intercept and replace method calls at compile time",
+                    "homepage": null,
+                    "id": 1182298061,
+                    "language": "C#",
+                    "license": "Apache-2.0",
+                    "last_commit": "2026-03-26T13:38:56Z",
+                    "open_issues": 0,
+                    "owner": "Tyrrx",
+                    "repo": "Splice",
+                    "stars": 0,
+                    "topics": [
+                      "csharp",
+                      "csharp-sourcegenerator",
+                      "interceptor",
+                      "roslyn-generator",
+                      "source-generator"
+                    ]
+                  },
+                  "first_seen": "2026-11-30T17:24:05.929Z"
+                }
+              ],
+              "description": "Author: Tyrrx\nA C# .NET library for Roslyn Source Generators implementing C# 14 Interceptors.\nNuget: https://www.nuget.org/packages/Splice/\nLink: https://ignatandrei.github.io/RSCG_Examples/v2/docs/Splice",
+              "node_type": "group",
+              "title": "Expand"
+            }
+          ],
+          "description": "Generated on : 2026-11-20 => 20 November 2026",
+          "node_type": "group",
+          "title": "310. Splice , in the AOP category"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "Source: https://github.com/OleksandrTsvirkun/VoloGen",
+                  "description": "OleksandrTsvirkun/VoloGen",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Roslyn incremental source generators that produce standard method overloads, interface implementations, and operators from a single core method you write yourself. Supports IParsable, IFormattable, IComparable, and IEquatable patterns.",
+                    "homepage": null,
+                    "id": 1193131190,
+                    "language": "C#",
+                    "license": "MIT",
+                    "last_commit": "2026-08-07T12:08:32Z",
+                    "open_issues": 6,
+                    "owner": "OleksandrTsvirkun",
+                    "repo": "VoloGen",
+                    "stars": 1,
+                    "topics": [
+                      "code-generation",
+                      "comparable",
+                      "csharp",
+                      "dotnet",
+                      "equality",
+                      "formattable",
+                      "parsable",
+                      "roslyn",
+                      "source-generator",
+                      "value-object"
+                    ]
+                  },
+                  "first_seen": "2026-11-30T17:24:05.929Z"
+                }
+              ],
+              "description": "Author: Oleksandr Tsvirkun\nMarker attribute for the VoloGen parsable source generator. Annotate a partial type with [AutoParsable] to generate IParsable<T>, ISpanParsable<T>, and optional IUtf8SpanParsable<T> implementations.\nNuget: https://www.nuget.org/packages/VoloGen.Parsable/\nLink: https://ignatandrei.github.io/RSCG_Examples/v2/docs/VoloGen",
+              "node_type": "group",
+              "title": "Expand"
+            }
+          ],
+          "description": "Generated on : 2026-11-19 => 19 November 2026",
+          "node_type": "group",
+          "title": "309. VoloGen , in the EnhancementClass category"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "Source: https://github.com/Nertti-Technologies/Synthetix",
+                  "description": "Nertti-Technologies/Synthetix",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "object-to-object mapper",
+                    "homepage": null,
+                    "id": 1246075426,
+                    "language": "C#",
+                    "license": "Apache-2.0",
+                    "last_commit": "2026-11-13T22:48:35Z",
+                    "open_issues": 1,
+                    "owner": "Nertti-Technologies",
+                    "repo": "Synthetix",
+                    "stars": 0,
+                    "topics": []
+                  },
+                  "first_seen": "2026-11-30T17:24:05.929Z"
+                }
+              ],
+              "description": "Author: Nertti Technologies\nA compile-time, source-generated object-to-object mapper for .NET. As fast as hand-written code, AOT friendly, with an auditable, drift-checked mapping manifest.\nNuget: https://www.nuget.org/packages/Synthetix/\nLink: https://ignatandrei.github.io/RSCG_Examples/v2/docs/Synthetix",
+              "node_type": "group",
+              "title": "Expand"
+            }
+          ],
+          "description": "Generated on : 2026-11-18 => 18 November 2026",
+          "node_type": "group",
+          "title": "308. Synthetix , in the Mapper category"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "Source: https://github.com/ZeroAlloc-Net/ZeroAlloc.Resilience",
+                  "description": "ZeroAlloc-Net/ZeroAlloc.Resilience",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Source-generated, zero-allocation resilience policies for .NET — Retry, Timeout, RateLimit, and CircuitBreaker as attributes on an interface.",
+                    "homepage": "https://resilience.zeroalloc.net",
+                    "id": 1214696721,
+                    "language": "C#",
+                    "license": "MIT",
+                    "last_commit": "2026-11-26T01:42:46Z",
+                    "open_issues": 6,
+                    "owner": "ZeroAlloc-Net",
+                    "repo": "ZeroAlloc.Resilience",
+                    "stars": 0,
+                    "topics": [
+                      "circuit-breaker",
+                      "csharp",
+                      "dotnet",
+                      "native-aot",
+                      "resilience",
+                      "retry",
+                      "roslyn",
+                      "source-generator",
+                      "zero-allocation",
+                      "zeroalloc"
+                    ]
+                  },
+                  "first_seen": "2026-11-30T17:24:05.929Z"
+                }
+              ],
+              "description": "Author: Marcel Roozekrans\nSource-generated, zero-allocation resilience policies for .NET. Add [Retry], [Timeout], [RateLimit], and [CircuitBreaker] to an interface; the generator emits a proxy composing all policies in declaration order. AOT-safe.\nNuget: https://www.nuget.org/packages/ZeroAlloc.Resilience/\nLink: https://ignatandrei.github.io/RSCG_Examples/v2/docs/ZeroAlloc.Resilience",
+              "node_type": "group",
+              "title": "Expand"
+            }
+          ],
+          "description": "Generated on : 2026-11-17 => 17 November 2026",
+          "node_type": "group",
+          "title": "307. ZeroAlloc.Resilience , in the AOP category"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "Source: https://github.com/Devsourceio/devsource-object-mapping",
+                  "description": "Devsourceio/devsource-object-mapping",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "DevSourceObjectMapping is an object mapping library for .NET that aims to replace the traditional AutoMapper, eliminating the use of Reflection in favor of Source Generators (Roslyn).",
+                    "homepage": null,
+                    "id": 1193398166,
+                    "language": "C#",
+                    "license": "MIT",
+                    "last_commit": "2026-07-22T14:43:10Z",
+                    "open_issues": 0,
+                    "owner": "Devsourceio",
+                    "repo": "devsource-object-mapping",
+                    "stars": 1,
+                    "topics": []
+                  },
+                  "first_seen": "2026-11-30T17:24:05.929Z"
+                }
+              ],
+              "description": "Author: DevSource Team\nDevSourceObjectMapping is an object mapping library for .NET that aims to replace the traditional AutoMapper, eliminating the use of Reflection in favor of Source Generators (Roslyn).\nNuget: https://www.nuget.org/packages/DevSource.ObjectMapping/\nLink: https://ignatandrei.github.io/RSCG_Examples/v2/docs/DevSource.ObjectMapping",
+              "node_type": "group",
+              "title": "Expand"
+            }
+          ],
+          "description": "Generated on : 2026-11-16 => 16 November 2026",
+          "node_type": "group",
+          "title": "306. DevSource.ObjectMapping , in the Mapper category"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "Source: https://github.com/AntonBergaker/BinaryBundle",
+                  "description": "AntonBergaker/BinaryBundle",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Efficiently serialize classes into binary using source generators",
+                    "homepage": null,
+                    "id": 462038081,
+                    "language": "C#",
+                    "license": "MIT",
+                    "last_commit": "2024-10-03T21:12:44Z",
+                    "open_issues": 3,
+                    "owner": "AntonBergaker",
+                    "repo": "BinaryBundle",
+                    "stars": 10,
+                    "topics": [
+                      "binary",
+                      "csharp",
+                      "packing",
+                      "serialization",
+                      "source-generation",
+                      "source-generator"
+                    ]
+                  },
+                  "first_seen": "2026-11-30T17:24:05.929Z"
+                }
+              ],
+              "description": "Author: Anton Bergaker\nSource generator for binary serialization for structs and classes.\nNuget: https://www.nuget.org/packages/BinaryBundle/\nLink: https://ignatandrei.github.io/RSCG_Examples/v2/docs/BinaryBundle",
+              "node_type": "group",
+              "title": "Expand"
+            }
+          ],
+          "description": "Generated on : 2026-11-15 => 15 November 2026",
+          "node_type": "group",
+          "title": "305. BinaryBundle , in the Serializer category"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "Source: https://github.com/dotnetbrightener/dotnet-brightener-framework",
+                  "description": "DotNetBrightener/dotnet-brightener-framework",
+                  "children": [],
+                  "repo_info": {
+                    "archived": true,
+                    "description": null,
+                    "homepage": null,
+                    "id": 304658242,
+                    "language": "C#",
+                    "license": "MIT",
+                    "last_commit": "2026-10-05T07:41:16Z",
+                    "open_issues": 0,
+                    "owner": "DotNetBrightener",
+                    "repo": "dotnet-brightener-framework",
+                    "stars": 0,
+                    "topics": []
+                  },
+                  "first_seen": "2026-11-30T17:24:05.929Z"
+                }
+              ],
+              "description": "Author: Vampire Coder\nDotNetBrightener.Mapper is a compile-time DTO and projection generator. It generates source constructors, LINQ projection expressions, and optional reverse mapping from a MappingTarget source type.\nNuget: https://www.nuget.org/packages/DotNetBrightener.Mapper/\nLink: https://ignatandrei.github.io/RSCG_Examples/v2/docs/DotNetBrightener.Mapper",
+              "node_type": "group",
+              "title": "Expand"
+            }
+          ],
+          "description": "Generated on : 2026-11-14 => 14 November 2026",
+          "node_type": "group",
+          "title": "304. DotNetBrightener.Mapper , in the Mapper category"
+        },
         {
           "children": [
             {
@@ -19,8 +378,8 @@
                     "id": 19104735,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-25T11:08:04Z",
-                    "open_issues": 27,
+                    "last_commit": "2026-11-30T17:21:55Z",
+                    "open_issues": 28,
                     "owner": "rodri-oliveira-dev",
                     "repo": "Dapper-FluentMap",
                     "stars": 464,
@@ -641,7 +1000,7 @@
                     "id": 1047931990,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-10-04T00:56:52Z",
+                    "last_commit": "2026-11-30T08:25:59Z",
                     "open_issues": 1,
                     "owner": "sator-imaging",
                     "repo": "TDoubles",
@@ -866,8 +1225,8 @@
                     "id": 350569181,
                     "language": "C#",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-29T07:21:39Z",
-                    "open_issues": 17,
+                    "last_commit": "2026-11-29T16:34:57Z",
+                    "open_issues": 18,
                     "owner": "serdedotnet",
                     "repo": "serde",
                     "stars": 217,
@@ -1022,8 +1381,8 @@
                     "id": 1037767218,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-24T20:21:58Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-11-30T12:07:43Z",
+                    "open_issues": 1,
                     "owner": "JerrettDavis",
                     "repo": "TinyBDD",
                     "stars": 4,
@@ -1264,7 +1623,7 @@
                     "id": 676754519,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T08:05:19Z",
+                    "last_commit": "2026-11-30T08:06:20Z",
                     "open_issues": 0,
                     "owner": "loresoft",
                     "repo": "AssemblyMetadata.Generators",
@@ -2193,8 +2552,8 @@
                     "id": 1022770999,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-24T09:18:28Z",
-                    "open_issues": 3,
+                    "last_commit": "2026-11-29T22:23:16Z",
+                    "open_issues": 5,
                     "owner": "themidnightgospel",
                     "repo": "Imposter",
                     "stars": 649,
@@ -2234,7 +2593,7 @@
                     "id": 968829029,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-25T20:10:44Z",
+                    "last_commit": "2026-11-30T17:20:11Z",
                     "open_issues": 0,
                     "owner": "MooVC",
                     "repo": "Monify",
@@ -2415,8 +2774,8 @@
                     "id": 550902717,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T04:11:08Z",
-                    "open_issues": 191,
+                    "last_commit": "2026-11-30T16:00:54Z",
+                    "open_issues": 199,
                     "owner": "dotnet",
                     "repo": "dotnet",
                     "stars": 1339,
@@ -2453,11 +2812,11 @@
                     "id": 747691207,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T14:30:04Z",
-                    "open_issues": 109,
+                    "last_commit": "2026-11-30T17:10:52Z",
+                    "open_issues": 76,
                     "owner": "thomhurst",
                     "repo": "TUnit",
-                    "stars": 3992,
+                    "stars": 3993,
                     "topics": [
                       "csharp",
                       "dotnet",
@@ -2493,7 +2852,7 @@
                     "id": 794203017,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-23T14:57:34Z",
+                    "last_commit": "2026-11-30T15:01:55Z",
                     "open_issues": 7,
                     "owner": "tyevco",
                     "repo": "TeCLI",
@@ -2528,11 +2887,11 @@
                     "id": 17620347,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T18:12:19Z",
-                    "open_issues": 4559,
+                    "last_commit": "2026-11-30T16:56:45Z",
+                    "open_issues": 4554,
                     "owner": "dotnet",
                     "repo": "aspnetcore",
-                    "stars": 38554,
+                    "stars": 38552,
                     "topics": [
                       "aspnetcore",
                       "dotnet",
@@ -2847,8 +3206,8 @@
                     "id": 970951585,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T07:35:49Z",
-                    "open_issues": 20,
+                    "last_commit": "2026-11-30T01:34:13Z",
+                    "open_issues": 23,
                     "owner": "Tim-Maes",
                     "repo": "Facet",
                     "stars": 1211,
@@ -3277,8 +3636,8 @@
                     "id": 485253725,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T14:31:16Z",
-                    "open_issues": 99,
+                    "last_commit": "2026-11-30T15:28:02Z",
+                    "open_issues": 103,
                     "owner": "JasonXuDeveloper",
                     "repo": "Nino",
                     "stars": 665,
@@ -4214,7 +4573,7 @@
                     "open_issues": 2,
                     "owner": "Cysharp",
                     "repo": "ZLinq",
-                    "stars": 5325,
+                    "stars": 5326,
                     "topics": [
                       "c-sharp",
                       "linq",
@@ -4555,7 +4914,7 @@
                     "id": 910233062,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T14:26:04Z",
+                    "last_commit": "2026-11-29T22:59:52Z",
                     "open_issues": 5,
                     "owner": "ipjohnson",
                     "repo": "DependencyModules",
@@ -4756,8 +5115,8 @@
                     "id": 352249848,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T11:02:19Z",
-                    "open_issues": 4,
+                    "last_commit": "2026-11-30T09:19:03Z",
+                    "open_issues": 3,
                     "owner": "DevTeam",
                     "repo": "Pure.DI",
                     "stars": 856,
@@ -4850,7 +5209,7 @@
                     "id": 854271606,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-25T20:10:16Z",
+                    "last_commit": "2026-11-30T17:20:48Z",
                     "open_issues": 0,
                     "owner": "MooVC",
                     "repo": "Valuify",
@@ -4885,7 +5244,7 @@
                     "id": 849599695,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T08:09:11Z",
+                    "last_commit": "2026-11-30T08:10:28Z",
                     "open_issues": 0,
                     "owner": "loresoft",
                     "repo": "Equatable.Generator",
@@ -5004,7 +5363,7 @@
                     "open_issues": 69,
                     "owner": "DapperLib",
                     "repo": "DapperAOT",
-                    "stars": 478,
+                    "stars": 479,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:41:37.907Z"
@@ -5184,8 +5543,8 @@
                     "id": 873588553,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T11:46:45Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-11-30T16:10:05Z",
+                    "open_issues": 1,
                     "owner": "credfeto",
                     "repo": "credfeto-version-constants-generator",
                     "stars": 6,
@@ -5335,7 +5694,7 @@
                     "open_issues": 24,
                     "owner": "DamianEdwards",
                     "repo": "RazorSlices",
-                    "stars": 595,
+                    "stars": 596,
                     "topics": [
                       "aspnetcore",
                       "csharp",
@@ -5737,7 +6096,7 @@
                     "id": 796914407,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-25T20:11:05Z",
+                    "last_commit": "2026-11-30T17:19:36Z",
                     "open_issues": 0,
                     "owner": "MooVC",
                     "repo": "Fluentify",
@@ -6680,8 +7039,8 @@
                     "id": 65080725,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T02:02:39Z",
-                    "open_issues": 36,
+                    "last_commit": "2026-11-30T17:03:16Z",
+                    "open_issues": 29,
                     "owner": "microsoft",
                     "repo": "testfx",
                     "stars": 1063,
@@ -8086,7 +8445,7 @@
                     "id": 721455918,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T22:01:53Z",
+                    "last_commit": "2026-11-30T06:40:02Z",
                     "open_issues": 0,
                     "owner": "igor-tkachev",
                     "repo": "AspectGenerator",
@@ -8232,7 +8591,7 @@
                     "id": 30932325,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-24T18:31:32Z",
+                    "last_commit": "2026-11-30T15:04:54Z",
                     "open_issues": 332,
                     "owner": "dotnet",
                     "repo": "extensions",
@@ -8304,11 +8663,11 @@
                     "id": 210716005,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T06:20:46Z",
-                    "open_issues": 8436,
+                    "last_commit": "2026-11-30T17:04:30Z",
+                    "open_issues": 8471,
                     "owner": "dotnet",
                     "repo": "runtime",
-                    "stars": 18474,
+                    "stars": 18476,
                     "topics": [
                       "dotnet",
                       "hacktoberfest",
@@ -8343,11 +8702,11 @@
                     "id": 17620347,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T18:12:19Z",
-                    "open_issues": 4559,
+                    "last_commit": "2026-11-30T16:56:45Z",
+                    "open_issues": 4554,
                     "owner": "dotnet",
                     "repo": "aspnetcore",
-                    "stars": 38554,
+                    "stars": 38552,
                     "topics": [
                       "aspnetcore",
                       "dotnet",
@@ -8383,11 +8742,11 @@
                     "id": 210716005,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T06:20:46Z",
-                    "open_issues": 8436,
+                    "last_commit": "2026-11-30T17:04:30Z",
+                    "open_issues": 8471,
                     "owner": "dotnet",
                     "repo": "runtime",
-                    "stars": 18474,
+                    "stars": 18476,
                     "topics": [
                       "dotnet",
                       "hacktoberfest",
@@ -8503,7 +8862,7 @@
                     "id": 696463074,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T08:03:12Z",
+                    "last_commit": "2026-11-30T09:04:03Z",
                     "open_issues": 0,
                     "owner": "aviationexam",
                     "repo": "json-converter-source-generator",
@@ -8799,8 +9158,8 @@
                     "id": 562318498,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T11:40:42Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-11-30T15:58:06Z",
+                    "open_issues": 1,
                     "owner": "credfeto",
                     "repo": "credfeto-enum-source-generation",
                     "stars": 25,
@@ -9790,7 +10149,7 @@
                     "id": 477474477,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T08:08:19Z",
+                    "last_commit": "2026-11-30T08:07:20Z",
                     "open_issues": 4,
                     "owner": "loresoft",
                     "repo": "Injectio",
@@ -9956,7 +10315,7 @@
                     "id": 289760110,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T08:40:57Z",
+                    "last_commit": "2026-11-29T22:29:57Z",
                     "open_issues": 10,
                     "owner": "sveinungf",
                     "repo": "spreadcheetah",
@@ -10415,7 +10774,7 @@
                     "open_issues": 44,
                     "owner": "martinothamar",
                     "repo": "Mediator",
-                    "stars": 3764,
+                    "stars": 3765,
                     "topics": [
                       "csharp",
                       "csharp-sourcegenerator",
@@ -10494,11 +10853,11 @@
                     "id": 11591313,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T09:36:16Z",
-                    "open_issues": 1,
+                    "last_commit": "2026-11-30T16:34:55Z",
+                    "open_issues": 3,
                     "owner": "reactiveui",
                     "repo": "refit",
-                    "stars": 9591,
+                    "stars": 9589,
                     "topics": [
                       "c-sharp",
                       "dotnet",
@@ -10713,11 +11072,11 @@
                     "id": 459090159,
                     "language": "C#",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-24T09:31:56Z",
-                    "open_issues": 60,
+                    "last_commit": "2026-11-30T16:54:49Z",
+                    "open_issues": 65,
                     "owner": "riok",
                     "repo": "mapperly",
-                    "stars": 4213,
+                    "stars": 4212,
                     "topics": [
                       "c-sharp",
                       "csharp",
@@ -11029,7 +11388,7 @@
                     "open_issues": 12,
                     "owner": "domn1995",
                     "repo": "dunet",
-                    "stars": 886,
+                    "stars": 887,
                     "topics": [
                       "csharp",
                       "csharp-sourcegenerator",
@@ -11220,10 +11579,10 @@
                     "language": "C#",
                     "license": "NOASSERTION",
                     "last_commit": "2026-03-25T20:27:06Z",
-                    "open_issues": 219,
+                    "open_issues": 220,
                     "owner": "CommunityToolkit",
                     "repo": "dotnet",
-                    "stars": 3773,
+                    "stars": 3775,
                     "topics": [
                       "csharp",
                       "dotnet",
@@ -11300,11 +11659,11 @@
                     "id": 210716005,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T06:20:46Z",
-                    "open_issues": 8436,
+                    "last_commit": "2026-11-30T17:04:30Z",
+                    "open_issues": 8471,
                     "owner": "dotnet",
                     "repo": "runtime",
-                    "stars": 18474,
+                    "stars": 18476,
                     "topics": [
                       "dotnet",
                       "hacktoberfest",
@@ -11380,11 +11739,11 @@
                     "id": 210716005,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T06:20:46Z",
-                    "open_issues": 8436,
+                    "last_commit": "2026-11-30T17:04:30Z",
+                    "open_issues": 8471,
                     "owner": "dotnet",
                     "repo": "runtime",
-                    "stars": 18474,
+                    "stars": 18476,
                     "topics": [
                       "dotnet",
                       "hacktoberfest",
@@ -11458,11 +11817,11 @@
                     "id": 210716005,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T06:20:46Z",
-                    "open_issues": 8436,
+                    "last_commit": "2026-11-30T17:04:30Z",
+                    "open_issues": 8471,
                     "owner": "dotnet",
                     "repo": "runtime",
-                    "stars": 18474,
+                    "stars": 18476,
                     "topics": [
                       "dotnet",
                       "hacktoberfest",
@@ -11738,7 +12097,7 @@
             "id": 490205201,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-23T03:34:49Z",
+            "last_commit": "2026-11-30T03:34:52Z",
             "open_issues": 4,
             "owner": "HavenDV",
             "repo": "DependencyPropertyGenerator",
@@ -11846,7 +12205,7 @@
             "open_issues": 2,
             "owner": "FastEndpoints",
             "repo": "FastEndpoints",
-            "stars": 6033,
+            "stars": 6032,
             "topics": [
               "aspnet",
               "fastendpoints",
@@ -12133,7 +12492,7 @@
             "open_issues": 5,
             "owner": "chickensoft-games",
             "repo": "LogicBlocks",
-            "stars": 319,
+            "stars": 320,
             "topics": [
               "app",
               "csharp",
@@ -12282,7 +12641,7 @@
             "id": 1061732918,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:11:53Z",
+            "last_commit": "2026-11-30T13:22:49Z",
             "open_issues": 1,
             "owner": "IeuanWalker",
             "repo": "MinimalApi.Endpoints",
@@ -12869,8 +13228,8 @@
             "id": 350569181,
             "language": "C#",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-29T07:21:39Z",
-            "open_issues": 17,
+            "last_commit": "2026-11-29T16:34:57Z",
+            "open_issues": 18,
             "owner": "serdedotnet",
             "repo": "serde",
             "stars": 217,
@@ -13093,7 +13452,7 @@
             "id": 199141711,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-24T15:14:23Z",
+            "last_commit": "2026-11-30T15:14:11Z",
             "open_issues": 29,
             "owner": "bUnit-dev",
             "repo": "bUnit",
@@ -13442,8 +13801,8 @@
                 "id": 295814700,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-29T06:31:01Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-30T10:24:50Z",
+                "open_issues": 8,
                 "owner": "devlooped",
                 "repo": "stunts",
                 "stars": 141,
@@ -14648,7 +15007,7 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-08-25T11:57:47Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "trampster",
                 "repo": "JsonSrcGen",
                 "stars": 151,
@@ -15712,7 +16071,7 @@
                 "id": 794203017,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-23T14:57:34Z",
+                "last_commit": "2026-11-30T15:01:55Z",
                 "open_issues": 7,
                 "owner": "tyevco",
                 "repo": "TeCLI",
@@ -15934,7 +16293,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:31:15.113Z",
+    "last_updated": "2026-11-30T17:24:05.929Z",
     "original_repository_info": {
       "archived": false,
       "description": "Roslyn Source Code Generators with Examples",
@@ -15942,8 +16301,8 @@
       "id": 338777978,
       "language": "HTML",
       "license": "MIT",
-      "last_commit": "2026-11-29T14:16:39Z",
-      "open_issues": 41,
+      "last_commit": "2026-11-30T14:31:10Z",
+      "open_issues": 35,
       "owner": "ignatandrei",
       "repo": "RSCG_Examples",
       "stars": 129,
@@ -15964,9 +16323,9 @@
         "roslyn"
       ]
     },
-    "original_repository_sha": "7ebba55e36202065a151a1dd8cda598bbc3e0df8",
+    "original_repository_sha": "33e369cd70243eacae37ed549d5ceb7c78c86ac0",
     "enhanced_repository": "enhansome/enhansome-RSCG_Examples",
     "enhanced_repository_description": null,
-    "title": "Awesome RSCG - 303 Examples of Roslyn Source Code Generators / 16 created by Microsoft / with stars"
+    "title": "Awesome RSCG - 312 Examples of Roslyn Source Code Generators / 16 created by Microsoft / with stars"
   }
 }
