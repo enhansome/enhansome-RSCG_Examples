@@ -97,7 +97,7 @@ Nuget: <https://www.nuget.org/packages/Incursa.Generators/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Incursa.Generators>
 
-Source: <https://github.com/incursa/generators> ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-11-30
+Source: <https://github.com/incursa/generators> ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -116,7 +116,7 @@ Nuget: <https://www.nuget.org/packages/ZeroAlloc.Validation/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/ZeroAlloc.Validation>
 
-Source: <https://github.com/ZeroAlloc-Net/ZeroAlloc.Validation> ⭐ 1 | 🐛 5 | 🌐 C# | 📅 2026-11-28
+Source: <https://github.com/ZeroAlloc-Net/ZeroAlloc.Validation> ⭐ 1 | 🐛 5 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -478,7 +478,7 @@ Nuget: <https://www.nuget.org/packages/LayeredCraft.OptimizedEnums/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/LayeredCraft.OptimizedEnums>
 
-Source: <https://github.com/layeredcraft/optimized-enums> ⭐ 0 | 🐛 3 | 🌐 C# | 📅 2026-11-25
+Source: <https://github.com/layeredcraft/optimized-enums> ⭐ 0 | 🐛 3 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -592,7 +592,7 @@ Nuget: <https://www.nuget.org/packages/SatorImaging.TDoubles/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/SatorImaging.TDoubles>
 
-Source: <https://github.com/sator-imaging/TDoubles> ⭐ 3 | 🐛 2 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/sator-imaging/TDoubles> ⭐ 3 | 🐛 1 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -710,7 +710,7 @@ Nuget: <https://www.nuget.org/packages/serde/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/serde>
 
-Source: <https://github.com/serdedotnet/serde> ⭐ 217 | 🐛 18 | 🌐 C# | 📅 2026-11-29
+Source: <https://github.com/serdedotnet/serde> ⭐ 217 | 🐛 18 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -767,7 +767,7 @@ Nuget: <https://www.nuget.org/packages/Bennewitz.Ninja.AutoVersioning/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Bennewitz.Ninja.AutoVersioning>
 
-Source: <https://github.com/JanusMael/Bennewitz.Ninja.AutoVersioning> ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-11-30
+Source: <https://github.com/JanusMael/Bennewitz.Ninja.AutoVersioning> ⭐ 0 | 🐛 0 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -1375,7 +1375,7 @@ Nuget: <https://www.nuget.org/packages/Monify/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Monify>
 
-Source: <https://github.com/MooVC/monify> ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/MooVC/monify> ⭐ 1 | 🐛 1 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -1470,13 +1470,13 @@ Author: Microsoft
 
 Provides APIs for annotating route handler endpoints in ASP.NET Core with OpenAPI annotations.
 
-This package was built from the source code at <https://github.com/dotnet/aspnetcore/tree/e77cb01b5529c137130757859f09f892dbdd2436> ⭐ 38,552 | 🐛 4,571 | 🌐 C# | 📅 2026-12-01
+This package was built from the source code at <https://github.com/dotnet/aspnetcore/tree/e77cb01b5529c137130757859f09f892dbdd2436> ⭐ 38,554 | 🐛 4,577 | 🌐 C# | 📅 2026-12-03
 
 Nuget: <https://www.nuget.org/packages/Microsoft.AspNetCore.OpenApi/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/XmlCommentGenerator>
 
-Source: <https://github.com/dotnet/dotnet/> ⭐ 1,339 | 🐛 216 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/dotnet/dotnet/> ⭐ 1,340 | 🐛 198 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -1493,7 +1493,7 @@ Nuget: <https://www.nuget.org/packages/TUnit/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/TUnit>
 
-Source: <https://github.com/thomhurst/TUnit> ⭐ 3,993 | 🐛 77 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/thomhurst/TUnit> ⭐ 3,994 | 🐛 81 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -1527,13 +1527,13 @@ Author: Microsoft
 
 Provides APIs for annotating route handler endpoints in ASP.NET Core with OpenAPI annotations.
 
-This package was built from the source code at <https://github.com/dotnet/aspnetcore/tree/e77cb01b5529c137130757859f09f892dbdd2436> ⭐ 38,552 | 🐛 4,571 | 🌐 C# | 📅 2026-12-01
+This package was built from the source code at <https://github.com/dotnet/aspnetcore/tree/e77cb01b5529c137130757859f09f892dbdd2436> ⭐ 38,554 | 🐛 4,577 | 🌐 C# | 📅 2026-12-03
 
 Nuget: <https://www.nuget.org/packages/Microsoft.AspNetCore.OpenApi>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Program>
 
-Source: <https://github.com/dotnet/aspnetcore/> ⭐ 38,552 | 🐛 4,571 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/dotnet/aspnetcore/> ⭐ 38,554 | 🐛 4,577 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -1628,7 +1628,7 @@ Nuget: <https://www.nuget.org/packages/ConsoleAppFramework/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/ConsoleAppFramework>
 
-Source: <https://github.com/Cysharp/ConsoleAppFramework> ⭐ 2,245 | 🐛 5 | 🌐 C# | 📅 2026-11-15
+Source: <https://github.com/Cysharp/ConsoleAppFramework> ⭐ 2,245 | 🐛 6 | 🌐 C# | 📅 2026-11-15
 
 </details>
 
@@ -1647,7 +1647,7 @@ Nuget: <https://www.nuget.org/packages/kli.Localize/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/kli.Localize>
 
-Source: <https://github.com/kl1mm/localize> ⭐ 48 | 🐛 0 | 🌐 C# | 📅 2026-07-16
+Source: <https://github.com/kl1mm/localize> ⭐ 48 | 🐛 0 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -1724,7 +1724,7 @@ Nuget: <https://www.nuget.org/packages/UtilityVerse.Copy/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/UtilityVerse.Copy>
 
-Source: <https://github.com/purkayasta/TheUtilityVerse> ⭐ 3 | 🐛 0 | 🌐 C# | 📅 2026-11-27
+Source: <https://github.com/purkayasta/TheUtilityVerse> ⭐ 3 | 🐛 1 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -1895,7 +1895,7 @@ Nuget: <https://www.nuget.org/packages/Nino/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Nino>
 
-Source: <https://github.com/JasonXuDeveloper/Nino> ⭐ 665 | 🐛 104 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/JasonXuDeveloper/Nino> ⭐ 665 | 🐛 102 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -2623,7 +2623,7 @@ Nuget: <https://www.nuget.org/packages/Pure.DI/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Pure.DI>
 
-Source: <https://github.com/DevTeam/Pure.DI> ⭐ 857 | 🐛 3 | 🌐 C# | 📅 2026-11-30
+Source: <https://github.com/DevTeam/Pure.DI> ⭐ 857 | 🐛 3 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -2661,7 +2661,7 @@ Nuget: <https://www.nuget.org/packages/Valuify/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Valuify>
 
-Source: <https://github.com/MooVC/valuify> ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/MooVC/valuify> ⭐ 2 | 🐛 1 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -2851,7 +2851,7 @@ Nuget: <https://www.nuget.org/packages/Credfeto.Version.Information.Generator/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Credfeto.Version.Information.Generator>
 
-Source: <https://github.com/credfeto/credfeto-version-constants-generator> ⭐ 6 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/credfeto/credfeto-version-constants-generator> ⭐ 6 | 🐛 0 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -2870,7 +2870,7 @@ Nuget: <https://www.nuget.org/packages/polytype/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/polytype>
 
-Source: <https://github.com/eiriktsarpalis/PolyType> ⭐ 292 | 🐛 38 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/eiriktsarpalis/PolyType> ⭐ 292 | 🐛 37 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -3117,7 +3117,7 @@ Nuget: <https://www.nuget.org/packages/Fluentify/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Fluentify>
 
-Source: <https://github.com/MooVC/fluentify> ⭐ 45 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/MooVC/fluentify> ⭐ 45 | 🐛 1 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -3640,7 +3640,7 @@ Nuget: <https://www.nuget.org/packages/MSTest.SourceGeneration/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/MSTest>
 
-Source: <https://github.com/microsoft/testfx> ⭐ 1,064 | 🐛 32 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/microsoft/testfx> ⭐ 1,064 | 🐛 46 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -4222,7 +4222,7 @@ Nuget: <https://www.nuget.org/packages/BuildInfo/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/BuildInfo>
 
-Source: <https://github.com/linkdotnet/BuildInformation> ⭐ 22 | 🐛 1 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/linkdotnet/BuildInformation> ⭐ 22 | 🐛 1 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -4412,7 +4412,7 @@ Nuget: <https://www.nuget.org/packages/Microsoft.Extensions.Telemetry.Abstractio
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/TelemetryLogging>
 
-Source: <https://github.com/dotnet/extensions> ⭐ 3,285 | 🐛 338 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/dotnet/extensions> ⭐ 3,285 | 🐛 342 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -4457,7 +4457,7 @@ Nuget: <https://www.nuget.org/packages/System.Runtime.InteropServices/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Com>
 
-Source: <https://github.com/dotnet/runtime> ⭐ 18,483 | 🐛 8,531 | 🌐 C# | 📅 2026-12-02
+Source: <https://github.com/dotnet/runtime> ⭐ 18,483 | 🐛 8,558 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -4478,7 +4478,7 @@ Nuget: <https://www.nuget.org/packages/Microsoft.Extensions.Http>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/RDG>
 
-Source: <https://github.com/dotnet/aspnetcore> ⭐ 38,552 | 🐛 4,571 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/dotnet/aspnetcore> ⭐ 38,554 | 🐛 4,577 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -4516,7 +4516,7 @@ Nuget: <https://www.nuget.org/packages/Microsoft.Extensions.Options>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Microsoft.Extensions.Options.Generators.OptionsValidatorGenerator>
 
-Source: <https://github.com/dotnet/runtime> ⭐ 18,483 | 🐛 8,531 | 🌐 C# | 📅 2026-12-02
+Source: <https://github.com/dotnet/runtime> ⭐ 18,483 | 🐛 8,558 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -4573,7 +4573,7 @@ Nuget: <https://www.nuget.org/packages/Aviationexam.GeneratedJsonConverters.Sour
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/jsonConverterSourceGenerator>
 
-Source: <https://github.com/aviationexam/json-converter-source-generator> ⭐ 5 | 🐛 0 | 🌐 C# | 📅 2026-11-30
+Source: <https://github.com/aviationexam/json-converter-source-generator> ⭐ 5 | 🐛 0 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -4611,7 +4611,7 @@ Nuget: <https://www.nuget.org/packages/AutoConstructor/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/AutoConstructor>
 
-Source: <https://github.com/k94ll13nn3/AutoConstructor> ⭐ 65 | 🐛 5 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/k94ll13nn3/AutoConstructor> ⭐ 65 | 🐛 0 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -4727,7 +4727,7 @@ Nuget: <https://www.nuget.org/packages/Credfeto.Enumeration.Source.Generation/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/CredFetoEnum>
 
-Source: <https://github.com/credfeto/credfeto-enum-source-generation> ⭐ 25 | 🐛 0 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/credfeto/credfeto-enum-source-generation> ⭐ 25 | 🐛 0 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -4765,7 +4765,7 @@ Nuget: <https://www.nuget.org/packages/Meziantou.Polyfill/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Meziantou.Polyfill>
 
-Source: <https://github.com/meziantou/Meziantou.Polyfill> ⭐ 104 | 🐛 2 | 🌐 C# | 📅 2026-12-02
+Source: <https://github.com/meziantou/Meziantou.Polyfill> ⭐ 105 | 🐛 2 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -5318,7 +5318,7 @@ Nuget: <https://www.nuget.org/packages/spreadcheetah/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/spreadcheetah>
 
-Source: <https://github.com/sveinungf/spreadcheetah> ⭐ 723 | 🐛 9 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/sveinungf/spreadcheetah> ⭐ 723 | 🐛 9 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -5506,7 +5506,7 @@ Nuget: <https://www.nuget.org/packages/MemoryPack/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/MemoryPack>
 
-Source: <https://github.com/Cysharp/MemoryPack> ⭐ 4,785 | 🐛 34 | 🌐 C# | 📅 2026-11-11
+Source: <https://github.com/Cysharp/MemoryPack> ⭐ 4,786 | 🐛 34 | 🌐 C# | 📅 2026-11-11
 
 </details>
 
@@ -5544,7 +5544,7 @@ Nuget: <https://www.nuget.org/packages/Mediator.SourceGenerator>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Mediator>
 
-Source: <https://github.com/martinothamar/Mediator> ⭐ 3,766 | 🐛 44 | 🌐 C# | 📅 2026-09-01
+Source: <https://github.com/martinothamar/Mediator> ⭐ 3,767 | 🐛 44 | 🌐 C# | 📅 2026-09-01
 
 </details>
 
@@ -5582,7 +5582,7 @@ Nuget: <https://www.nuget.org/packages/Refit/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Refit>
 
-Source: <https://github.com/reactiveui/refit> ⭐ 9,589 | 🐛 2 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/reactiveui/refit> ⭐ 9,587 | 🐛 2 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -5683,7 +5683,7 @@ Nuget: <https://www.nuget.org/packages/Riok.Mapperly/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/mapperly>
 
-Source: <https://github.com/riok/mapperly> ⭐ 4,214 | 🐛 60 | 🌐 C# | 📅 2026-12-01
+Source: <https://github.com/riok/mapperly> ⭐ 4,213 | 🐛 62 | 🌐 C# | 📅 2026-12-02
 
 </details>
 
@@ -6055,7 +6055,7 @@ Nuget: <https://www.nuget.org/packages/Microsoft.Extensions.Logging/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/Microsoft.Extensions.Logging>
 
-Source: <https://github.com/dotnet/runtime> ⭐ 18,483 | 🐛 8,531 | 🌐 C# | 📅 2026-12-02
+Source: <https://github.com/dotnet/runtime> ⭐ 18,483 | 🐛 8,558 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -6101,7 +6101,7 @@ Nuget: <https://www.nuget.org/packages/System.Text.RegularExpressions/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/System.Text.RegularExpressions>
 
-Source: <https://github.com/dotnet/runtime> ⭐ 18,483 | 🐛 8,531 | 🌐 C# | 📅 2026-12-02
+Source: <https://github.com/dotnet/runtime> ⭐ 18,483 | 🐛 8,558 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -6139,7 +6139,7 @@ Nuget: <https://www.nuget.org/packages/System.Text.Json/>
 
 Link: <https://ignatandrei.github.io/RSCG_Examples/v2/docs/System.Text.Json>
 
-Source: <https://github.com/dotnet/runtime> ⭐ 18,483 | 🐛 8,531 | 🌐 C# | 📅 2026-12-02
+Source: <https://github.com/dotnet/runtime> ⭐ 18,483 | 🐛 8,558 | 🌐 C# | 📅 2026-12-03
 
 </details>
 
@@ -6623,7 +6623,7 @@ Why I have not tested : later
 
 <https://github.com/ignatandrei/RSCG_Examples/issues/new?title=RazorGen&body=https://github.com/dartk/RazorGen>
 
-74. [SerdeDn](https://github.com/serdedotnet/serde) ⭐ 217 | 🐛 18 | 🌐 C# | 📅 2026-11-29 , <https://github.com/serdedotnet/serde> ⭐ 217 | 🐛 18 | 🌐 C# | 📅 2026-11-29
+74. [SerdeDn](https://github.com/serdedotnet/serde) ⭐ 217 | 🐛 18 | 🌐 C# | 📅 2026-12-03 , <https://github.com/serdedotnet/serde> ⭐ 217 | 🐛 18 | 🌐 C# | 📅 2026-12-03
 
 Why I have not tested : serializer. Done by MSFT with System.Text.Json
 
@@ -6732,7 +6732,7 @@ Why I have not tested : old ISourceGenerator
 
 Why I have not tested : old ISourceGenerator
 
-7. [AutoInterface](https://github.com/beakona/AutoInterface) ⭐ 88 | 🐛 3 | 🌐 C# | 📅 2026-02-16 , <https://github.com/beakona/AutoInterface> ⭐ 88 | 🐛 3 | 🌐 C# | 📅 2026-02-16
+7. [AutoInterface](https://github.com/beakona/AutoInterface) ⭐ 89 | 🐛 3 | 🌐 C# | 📅 2026-02-16 , <https://github.com/beakona/AutoInterface> ⭐ 89 | 🐛 3 | 🌐 C# | 📅 2026-02-16
 
 Why I have not tested : old ISourceGenerator
 
@@ -6740,7 +6740,7 @@ Why I have not tested : old ISourceGenerator
 
 Why I have not tested : old ISourceGenerator
 
-9. [avatar](https://github.com/kzu/avatar) ⭐ 141 | 🐛 8 | 🌐 C# | 📅 2026-11-30 , <https://github.com/kzu/avatar> ⭐ 141 | 🐛 8 | 🌐 C# | 📅 2026-11-30
+9. [avatar](https://github.com/kzu/avatar) ⭐ 141 | 🐛 7 | 🌐 C# | 📅 2026-12-03 , <https://github.com/kzu/avatar> ⭐ 141 | 🐛 7 | 🌐 C# | 📅 2026-12-03
 
 Why I have not tested : archived
 
@@ -6772,7 +6772,7 @@ Why I have not tested : not having nuget, but having IIncrementalGenerator
 
 Why I have not tested : old ISourceGenerator
 
-17. [CsvMole](https://github.com/pippinmole/CsvMole.NET) ⭐ 1 | 🐛 12 | 🌐 C# | 📅 2026-11-19 , <https://github.com/pippinmole/CsvMole.NET> ⭐ 1 | 🐛 12 | 🌐 C# | 📅 2026-11-19
+17. [CsvMole](https://github.com/pippinmole/CsvMole.NET) ⭐ 1 | 🐛 13 | 🌐 C# | 📅 2026-12-03 , <https://github.com/pippinmole/CsvMole.NET> ⭐ 1 | 🐛 13 | 🌐 C# | 📅 2026-12-03
 
 Why I have not tested : not having nuget, but having IIncrementalGenerator
 
@@ -6848,7 +6848,7 @@ Why I have not tested : old ISourceGenerator
 
 Why I have not tested : old ISourceGenerator
 
-36. [FastEnumGenerator](https://github.com/musictopia2/FastEnumGenerator) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-10-16 , <https://github.com/musictopia2/FastEnumGenerator> ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-10-16
+36. [FastEnumGenerator](https://github.com/musictopia2/FastEnumGenerator) ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-12-03 , <https://github.com/musictopia2/FastEnumGenerator> ⭐ 2 | 🐛 0 | 🌐 C# | 📅 2026-12-03
 
 Why I have not tested : no readme
 
@@ -6944,7 +6944,7 @@ Why I have not tested : not having nuget, but having IIncrementalGenerator
 
 Why I have not tested : old ISourceGenerator
 
-60. [kli.Localize](https://github.com/kl1mm/localize) ⭐ 48 | 🐛 0 | 🌐 C# | 📅 2026-07-16 , <https://github.com/kl1mm/localize> ⭐ 48 | 🐛 0 | 🌐 C# | 📅 2026-07-16
+60. [kli.Localize](https://github.com/kl1mm/localize) ⭐ 48 | 🐛 0 | 🌐 C# | 📅 2026-12-02 , <https://github.com/kl1mm/localize> ⭐ 48 | 🐛 0 | 🌐 C# | 📅 2026-12-02
 
 Why I have not tested : old ISourceGenerator
 
@@ -7196,4 +7196,4 @@ This is the list
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
